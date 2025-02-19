@@ -3,7 +3,7 @@
 ## Overview
 Triton's cache system accelerates kernel compilation by storing precompiled artifacts (PTX, CUBIN, HSACO etc.) and metadata. This document explains its structure, behavior and customization options.
 
-<img src="triton_cache_flowchart.png" width="100%" height="100%">
+<img src="triton_cache_flowchart.png" width="70%">
 
 ---
 
